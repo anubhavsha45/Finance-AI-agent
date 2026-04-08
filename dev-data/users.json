@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Anubhav Sharma",
+    "email": "anubhav@gmail.com",
+    "password": "test1234",
+    "passwordConfirm": "test1234"
+  },
+  {
+    "name": "Rahul Verma",
+    "email": "rahul@gmail.com",
+    "password": "test1234",
+    "passwordConfirm": "test1234"
+  }
+]
